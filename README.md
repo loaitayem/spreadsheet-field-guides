@@ -32,3 +32,5 @@ The workbook guides can be followed in an empty spreadsheet. They use English fo
 Published by the maker of the optional spreadsheet products linked at the end of each guide. The guides and scripts were written with AI assistance and checked with executable examples. There are no paid testimonials, invented customer results or purchase requirements. The public tests check the CSV tools; the spreadsheet guides include manual check cases, not a claim that Excel or Google Sheets was exercised by this author.
 
 All example transactions and book names are fictional. No telemetry, email collection or customer data is included. The free materials are free to use, not to resell; linked paid products have their own terms.
+
+© 2026 FABROQ LLC. Terms of use: see [LICENSE](LICENSE).
