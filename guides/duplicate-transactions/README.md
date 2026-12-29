@@ -54,7 +54,3 @@ output total = input total - removed total
 Also check `4 input rows = 3 retained + 1 removed`. A matching equation proves that the edit was executed as planned; the statement evidence proves whether that plan was justified. Both checks matter.
 
 Run the report again on the new file. An empty repeated-record list means no **exact** duplicates remain; it does not prove the absence of altered or incomplete duplicates. The parser's behavior follows [Python's CSV documentation](https://docs.python.org/3/library/csv.html).
-
-## Optional help with a file
-
-Maker disclosure: we offer [One-File CSV Cleanup](https://payhip.com/b/HNqL6), an optional paid service using AI. It refuses files containing bank/card numbers, passwords, identity numbers or other people's personal data. Check its current scope, file limits and privacy instructions before ordering; do not assume an unredacted bank export is eligible. The review and cleanup method above is free, and you should not post private transaction files in public comments or repository issues.

@@ -55,7 +55,3 @@ For this sample, check five data records, reference `000041`, the quoted comma i
 For your own file, compare the original and output record counts and the statement totals before replacing any downstream input. A tidier appearance is not proof of correct accounting.
 
 Technical reference: [Python's CSV reader and writer](https://docs.python.org/3/library/csv.html) handle quoting and embedded line breaks when files are opened with `newline=""`.
-
-## Optional ready-made product
-
-Maker disclosure: we make [CSV Tidy Kit](https://payhip.com/b/x6Qqh). It is an optional paid alternative if you want the packaged tool; the full cleanup above is free. Check the product page for its supported inputs and terms before buying.

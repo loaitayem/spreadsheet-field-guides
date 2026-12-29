@@ -81,7 +81,3 @@ With February 2028 and the as-of date February 3, enter `1, 0, 1` in C2:C4:
 | Change as-of to January 31 | 0 | 0 | blank |
 
 Reset February 2 Planned to 1 for the daily-habit example. Blanks on eligible days count in the denominator; changing a miss to blank must not improve the percentage. Check these cases in your own spreadsheet program before relying on it. English formula names and comma separators are shown; locale settings may differ. No interactive Excel or Google Sheets verification is claimed here.
-
-## Optional annual workbook
-
-Maker disclosure: we make [Annual Habit Tracker](https://loaitayem.gumroad.com/l/wzmjkk), a paid workbook for up to 30 habits over 12 months. Its published rule uses **elapsed calendar days**, with blanks counted as 0 and streaks reset each month; it does not claim the optional rest-day denominator used in this free guide. Read the listing's formula-testing and spreadsheet-application limitations before buying. You can use the complete one-month method above without it.

@@ -65,7 +65,3 @@ Fill B2 down through B13. Format A2:A13 as `mmm yyyy`. February's count is **1**
 - Do not count January by month number alone; it combines January across every year.
 
 Microsoft's [COUNTIFS reference](https://support.microsoft.com/en-us/excel/functions/countifs-function) describes the multiple-condition behavior. The formulas here have worked expected values for you to check; this publication does not claim an interactive Excel or Google Sheets test.
-
-## Optional workbook bundle
-
-Maker disclosure: we make [Spreadsheet Starter Bundle 2](https://loaitayem.gumroad.com/l/umyyy). It includes an English reading log, an English annual habit tracker and a Spanish-language household budget workbook. Data entry is manual; it is not a book lookup or synchronization service. The free log above stands on its own. Read the listing's compatibility and testing limitations before choosing the paid bundle.

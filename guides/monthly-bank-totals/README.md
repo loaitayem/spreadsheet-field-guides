@@ -54,7 +54,3 @@ Run the report on your copy. A date such as `2027-02-29`, a value such as `$1,20
 Check that the category totals sum to the original export's signed total. Where the export covers exactly the statement period and its balance convention matches, also check `opening balance + signed movements = closing balance`. A credit-card statement may use a different balance sign. An unexplained difference means the report is not ready to use.
 
 If you save output with shell redirection, use a new filename and never redirect onto your input. The shell can truncate a file before Python reads it.
-
-## Optional ready-made product
-
-Maker disclosure: we make [Bank CSV to Monthly Budget Report](https://payhip.com/b/DxPfZ). It is an optional paid packaged alternative. This guide's local report is complete without buying it; consult the listing for the paid product's exact input requirements and scope.
